@@ -1,0 +1,256 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #4facfe, #e3f2fd);
+  transition: 0.3s;
+}
+
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+.top-bg {
+  position: absolute;
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(to right, #2196f3, #21cbf3);
+  border-bottom-left-radius: 60% 30%;
+  border-bottom-right-radius: 60% 30%;
+  z-index: -1;
+}
+
+body.dark .top-bg {
+  background: linear-gradient(to right, #000000, #333333);
+}
+
+.container {
+  padding: 30px;
+  width: 95%;
+  margin: 40px auto;
+  text-align: center;
+  position: relative;
+}
+
+.custom-image {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 230px;
+  height: 200px;
+}
+
+.mode-toggle {
+  position: absolute;
+  right: 40px;
+  top: 20px;
+  width: 80px;
+  height: 30px;
+  background: #eee;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggle-circle {
+  width: 26px;
+  height: 30px;
+  background: rgb(218, 211, 211);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.mode-toggle span {
+  flex: 1;
+  text-align: center;
+  font-weight: bold;
+  color: #333;
+  font-size: 12px;
+}
+
+body.dark .mode-toggle {
+  background: black;
+}
+
+body.dark .mode-toggle span {
+  color: white;
+}
+
+body.dark .toggle-circle {
+  transform: translateX(60px);
+}
+
+.doctor-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.doctor-bg {
+  background: white;
+  border-radius: 50%;
+  width: 280px;
+  height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border: 6px solid white;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2), 0 0 40px rgba(33, 203, 243, 0.6);
+}
+
+.doctor-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+h2 {
+  margin-top: 20px;
+  color: #0d47a1;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+body.dark h2 {
+  color: #90caf9;
+}
+
+.input-wrapper {
+  position: relative;
+  width: 50%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+}
+
+input {
+  width: 100%;
+  padding: 16px 55px 16px 16px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* 🔥 FORCE PERFECT CENTER */
+.mic {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+button {
+  margin-top: 20px;
+  padding: 14px 40px;
+  background: linear-gradient(to right, #1565c0, #42a5f5);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.card {
+  position: absolute;
+  width: 240px;
+  padding: 18px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.6);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+body.dark .card {
+  background: rgba(0,0,0,0.6);
+  color: white;
+}
+
+.tips-box {
+  position: absolute;
+  left: 40px;
+  top: 260px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%; /* 🔥 makes it circle */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background: linear-gradient(135deg, #fffffe, #1565c0);
+  color: white;
+  padding: 15px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.note-box {
+  right: 40px;
+  top: 260px;
+  border-left: 5px solid #ff9800;
+}
+
+#result {
+  margin-top: 40px;
+  width: 85%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: left;
+  line-height: 1.8;
+}
+
+body.dark #result {
+  background: rgba(0,0,0,0.7);
+  color: white;
+}
+
+#loadingBox {
+  margin-top: 20px;
+  display: none;
+  width: 40%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#progressBarContainer {
+  background: #ddd;
+  height: 8px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(to right, #42a5f5, #1565c0);
+  transition: width 0.3s;
+}
+
+#progressText {
+  font-size: 13px;
+  margin-top: 5px;
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Healthcare Symptom Checker</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- marked.js -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body>
+
+<div class="top-bg"></div>
+
+<div class="container">
+
+  <!-- Top Image -->
+  <img class="custom-image"  
+  src="https://drive.google.com/thumbnail?id=1n7Q5R4Aa_RlGI5juSHQU3RegVlcsoyo0&sz=w1000" 
+  alt="image">
+
+  <!-- Dark Mode Toggle -->
+  <div class="mode-toggle" onclick="toggleMode()">
+    <div class="toggle-circle" id="toggleCircle">☀️</div>
+    <span id="modeText">DAY MODE</span>
+  </div>
+
+  <!-- Doctor Image -->
+  <div class="doctor-wrapper">
+    <div class="doctor-bg">
+      <img src="https://drive.google.com/thumbnail?id=1MOLbTBIK25PkkkmtzCxvg2Rcjs5vvH3I&sz=w1000">
+    </div>
+  </div>
+
+  <!-- Title -->
+  <h2>Healthcare Symptom Checker</h2>
+
+  <!-- Input -->
+  <div class="input-wrapper">
+    <input id="symptoms" placeholder="Enter symptoms">
+    <span class="mic">🎤</span>
+  </div>
+
+  <br>
+
+  <!-- Button -->
+  <button onclick="checkSymptoms()">Check</button>
+
+  <!-- Tips -->
+  <div class="card tips-box">
+    <b>💡 Health Tips</b>
+    <p id="tip">Stay hydrated 💧</p>
+  </div>
+
+  <!-- Note -->
+  <div class="card note-box">
+    <b>⚠️ Note:</b><br>
+    This tool is for educational purposes only.<br>
+    Always consult a doctor.
+  </div>
+
+  <!-- Loading -->
+  <div id="loadingBox">
+    <div id="progressBarContainer">
+      <div id="progressBar"></div>
+    </div>
+    <p id="progressText">0%</p>
+  </div>
+
+  <!-- Result -->
+  <div id="result"></div>
+
+</div>
+
+<!-- JS -->
+<script src="main.js"></script>
+
+</body>
+</html>
